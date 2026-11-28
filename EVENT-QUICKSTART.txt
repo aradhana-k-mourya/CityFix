@@ -1,0 +1,11 @@
+CITYFIX EVENT QUICK START
+
+1. Install Node.js 24 or newer.
+2. Double-click Start CityFix.cmd.
+3. Wait for the browser to open http://localhost:8787.
+4. Allow location access only if you want to demonstrate Live location.
+5. To publish a report, choose a map location, fill out the report, and select Publish.
+
+The map's SAMPLE pins/cards are fictional. Published reports are saved in outputs/data/cityfix.sqlite. Keep the local server open during the demo.
+
+For deployment instructions and honest demo/privacy boundaries, read README.md and PROJECT-SUBMISSION.md. Docker deployment uses a persistent volume; public location access requires HTTPS. The ZIP intentionally excludes the live database so private visitor reports are not shared.

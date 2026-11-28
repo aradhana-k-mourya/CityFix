@@ -1,0 +1,1 @@
+This full project archive includes the current SQLite database and its existing visitor reports. Review those reports and their map coordinates before sharing publicly. `data/issues.json` is the older migration backup; the current database is `data/cityfix.sqlite`.
